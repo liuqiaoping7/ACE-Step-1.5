@@ -261,3 +261,12 @@ docs/.vitepress/dist/
 docs/.vitepress/cache/
 docs/en/awesome.md
 package-lock.json
+
+# QNN 性能实验：二进制产物、原始 trace、临时与状态文件不入库
+qnn/results/**/*.pt
+qnn/results/**/*.sqlite
+qnn/results/**/*.nsys-rep
+qnn/results/**/*.prof
+qnn/results/**/run0_codes.txt
+qnn/results/**/*.status
+qnn/results/**/*_nsys_tmp/
