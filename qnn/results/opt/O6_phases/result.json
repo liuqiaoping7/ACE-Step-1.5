@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "commit": "79d5713",
+  "cmd": "qnn/perf/bench_e2e.py --tag O6_phases --backend vllm --offload --offload-dit --runs 4 --phases",
+  "date": "2026-11-21 00:30:49",
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "torch": "2.10.0+cu128",
+  "python": "3.12.13",
+  "args": {
+   "tag": "O6_phases",
+   "lm": "acestep-5Hz-lm-0.6B",
+   "backend": "vllm",
+   "offload": true,
+   "offload_dit": true,
+   "quant": null,
+   "compile": false,
+   "flash": false,
+   "runs": 4,
+   "duration": 30,
+   "seed": 42,
+   "cprofile": false,
+   "phases": true,
+   "nsys_range": false
+  }
+ },
+ "summary": {
+  "wall_median_s": 4.837,
+  "wall_min_s": 4.475,
+  "wall_max_s": 13.34,
+  "wall_cv": 0.5439,
+  "time_costs_median": {
+   "dit_diffusion_per_step_time_cost": 0.06,
+   "dit_diffusion_time_cost": 0.479,
+   "dit_encoder_time_cost": 0.019,
+   "dit_offload_time_cost": 0.409,
+   "dit_total_time_cost": 1.093,
+   "dit_vae_decode_time_cost": 0.607,
+   "lm_phase1_time": 1.33,
+   "lm_phase2_time": 1.331,
+   "lm_total_time": 2.643,
+   "pipeline_total_time": 3.736
+  },
+  "peak_alloc_gb_max": 6.778,
+  "peak_reserved_gb_max": 6.898,
+  "cold_start_s": {
+   "dit_init": 43.26,
+   "lm_init": 46.29,
+   "warmup_run": 95.8871
+  }
+ },
+ "runs": [
+  {
+   "run": -1,
+   "warmup": true,
+   "wall_s": 95.8871,
+   "time_costs": {
+    "lm_phase1_time": 1.9413,
+    "lm_phase2_time": 1.1197,
+    "lm_total_time": 3.0609,
+    "dit_encoder_time_cost": 0.0755,
+    "dit_diffusion_time_cost": 7.291,
+    "dit_diffusion_per_step_time_cost": 0.9114,
+    "dit_total_time_cost": 11.922,
+    "dit_offload_time_cost": 65.7491,
+    "dit_vae_decode_time_cost": 4.5555,
+    "pipeline_total_time": 14.9829
+   },
+   "peak_alloc_gb": 6.62,
+   "peak_reserved_gb": 6.74,
+   "codes_md5": "8669ef94f6",
+   "n_codes": 150,
+   "wav_md5": "6a4f34f64c"
+  },
+  {
+   "run": 0,
+   "warmup": false,
+   "wall_s": 13.3403,
+   "time_costs": {
+    "lm_phase1_time": 7.5293,
+    "lm_phase2_time": 2.2714,
+    "lm_total_time": 9.8007,
+    "dit_encoder_time_cost": 0.0892,
+    "dit_diffusion_time_cost": 0.7247,
+    "dit_diffusion_per_step_time_cost": 0.0906,
+    "dit_total_time_cost": 1.4637,
+    "dit_offload_time_cost": 0.4917,
+    "dit_vae_decode_time_cost": 0.6498,
+    "pipeline_total_time": 11.2644
+   },
+   "peak_alloc_gb": 6.778,
+   "peak_reserved_gb": 6.898,
+   "codes_md5": "8669ef94f6",
+   "n_codes": 150,
+   "wav_md5": "6a4f34f64c"
+  },
+  {
+   "run": 1,
+   "warmup": false,
+   "wall_s": 4.9134,
+   "time_costs": {
+    "lm_phase1_time": 1.4365,
+    "lm_phase2_time": 1.2647,
+    "lm_total_time": 2.7011,
+    "dit_encoder_time_cost": 0.0195,
+    "dit_diffusion_time_cost": 0.4663,
+    "dit_diffusion_per_step_time_cost": 0.0583,
+    "dit_total_time_cost": 1.1427,
+    "dit_offload_time_cost": 0.4149,
+    "dit_vae_decode_time_cost": 0.6568,
+    "pipeline_total_time": 3.8438
+   },
+   "peak_alloc_gb": 6.778,
+   "peak_reserved_gb": 6.885,
+   "codes_md5": "8669ef94f6",
+   "n_codes": 150,
+   "wav_md5": "6a4f34f64c"
+  },
+  {
+   "run": 2,
+   "warmup": false,
+   "wall_s": 4.7605,
+   "time_costs": {
+    "lm_phase1_time": 1.2227,
+    "lm_phase2_time": 1.3617,
+    "lm_total_time": 2.5844,
+    "dit_encoder_time_cost": 0.0188,
+    "dit_diffusion_time_cost": 0.4602,
+    "dit_diffusion_per_step_time_cost": 0.0575,
+    "dit_total_time_cost": 1.0438,
+    "dit_offload_time_cost": 0.4038,
+    "dit_vae_decode_time_cost": 0.5648,
+    "pipeline_total_time": 3.6282
+   },
+   "peak_alloc_gb": 6.777,
+   "peak_reserved_gb": 6.895,
+   "codes_md5": "8669ef94f6",
+   "n_codes": 150,
+   "wav_md5": "6a4f34f64c"
+  },
+  {
+   "run": 3,
+   "warmup": false,
+   "wall_s": 4.4746,
+   "time_costs": {
+    "lm_phase1_time": 1.1811,
+    "lm_phase2_time": 1.2996,
+    "lm_total_time": 2.4807,
+    "dit_encoder_time_cost": 0.0191,
+    "dit_diffusion_time_cost": 0.4925,
+    "dit_diffusion_per_step_time_cost": 0.0616,
+    "dit_total_time_cost": 1.042,
+    "dit_offload_time_cost": 0.2865,
+    "dit_vae_decode_time_cost": 0.5304,
+    "pipeline_total_time": 3.5227
+   },
+   "peak_alloc_gb": 6.777,
+   "peak_reserved_gb": 6.891,
+   "codes_md5": "8669ef94f6",
+   "n_codes": 150,
+   "wav_md5": "6a4f34f64c"
+  }
+ ]
+}

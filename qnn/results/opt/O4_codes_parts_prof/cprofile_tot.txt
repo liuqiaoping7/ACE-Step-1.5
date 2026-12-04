@@ -1,0 +1,48 @@
+         557022 function calls (486690 primitive calls) in 4.987 seconds
+
+   Ordered by: internal time
+   List reduced from 1093 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+  573/296    2.030    0.004    2.030    0.007 {method 'item' of 'torch._C.TensorBase' objects}
+    44/22    0.851    0.019    0.851    0.039 {method 'cpu' of 'torch._C.TensorBase' objects}
+        3    0.716    0.239    0.716    0.239 {built-in method gc.collect}
+5374/5008    0.260    0.000    0.260    0.000 {method 'to' of 'torch._C.TensorBase' objects}
+       13    0.161    0.012    0.161    0.012 {built-in method torch._C._cuda_emptyCache}
+     1397    0.073    0.000    0.192    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py:59(forward)
+     25/2    0.067    0.003    0.000    0.000 {method 'acquire' of '_thread.lock' objects}
+3188/2695    0.057    0.000    0.057    0.000 {built-in method torch._C._nn.linear}
+    44362    0.052    0.000    2.665    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/utils/_device.py:105(__torch_function__)
+     1397    0.038    0.000    0.038    0.000 {method 'mean' of 'torch._C.TensorBase' objects}
+     1397    0.036    0.000    0.036    0.000 {built-in method torch.rsqrt}
+ 1608/804    0.032    0.000    0.033    0.000 {method 'tolist' of 'torch._C.TensorBase' objects}
+        1    0.028    0.028    0.028    0.028 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/conditioning_embed.py:18(infer_refer_latent)
+      244    0.023    0.000    0.038    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py:93(apply_rotary_pos_emb)
+2261/1829    0.020    0.000    0.020    0.000 {method 'pow' of 'torch._C.TensorBase' objects}
+      192    0.016    0.000    0.264    0.001 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:478(forward)
+4304/2152    0.015    0.000    0.016    0.000 {method 'cuda' of 'torch._C.TensorBase' objects}
+       56    0.014    0.000    0.015    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_library/custom_ops.py:346(backend_impl)
+     2008    0.014    0.000    0.017    0.000 {_launch_kernel}
+  776/392    0.014    0.000    0.014    0.000 {built-in method torch.conv1d}
+ 1275/694    0.013    0.000    0.014    0.000 {built-in method torch.tensor}
+      436    0.013    0.000    0.013    0.000 {built-in method torch._C._nn.scaled_dot_product_attention}
+       56    0.012    0.000    0.013    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/flash_attn/flash_attn_interface.py:142(_flash_attn_varlen_forward)
+   7363/0    0.012    0.000    0.000          /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/nn/modules/module.py:1780(_call_impl)
+    40/34    0.012    0.000    0.012    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/tokenization_utils_base.py:1106(__getattr__)
+      644    0.011    0.000    0.011    0.000 {built-in method torch.cat}
+      607    0.010    0.000    0.098    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:904(compile_wrapper)
+      285    0.010    0.000    0.011    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/autograd/grad_mode.py:289(__enter__)
+      267    0.009    0.000    0.033    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/cuda/graphs.py:141(replay)
+2984/2120    0.009    0.000    0.009    0.000 {method 'reshape' of 'torch._C.TensorBase' objects}
+      488    0.009    0.000    0.014    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py:86(rotate_half)
+36600/5757    0.008    0.000    0.009    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/nn/modules/module.py:2829(named_modules)
+   7337/0    0.007    0.000    0.000          /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/nn/modules/module.py:1772(_wrapped_call_impl)
+     6294    0.007    0.000    0.019    0.000 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/pinned_offload.py:40(_iter_slots)
+     1428    0.007    0.000    0.007    0.000 {method 'add' of 'torch._C.TensorBase' objects}
+        5    0.007    0.001    0.016    0.003 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/pinned_offload.py:125(_offload_to_cpu)
+        5    0.006    0.001    0.244    0.049 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/pinned_offload.py:88(_load_to_device)
+     2008    0.006    0.000    0.035    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_inductor/runtime/triton_heuristics.py:1338(run)
+      408    0.006    0.000    0.139    0.000 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:292(forward)
+  538/269    0.006    0.000    0.006    0.000 {built-in method torch._ops.aten.}
+
+

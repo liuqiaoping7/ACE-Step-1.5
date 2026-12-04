@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "commit": "4718e16",
+  "cmd": "qnn/perf/bench_e2e.py --tag L_O8_30s --backend vllm --offload --offload-dit --duration 30 --runs 3",
+  "date": "2026-11-21 03:05:53",
+  "gpu": "NVIDIA GeForce RTX 4060",
+  "torch": "2.10.0+cu128",
+  "python": "3.12.13",
+  "args": {
+   "tag": "L_O8_30s",
+   "lm": "acestep-5Hz-lm-0.6B",
+   "backend": "vllm",
+   "offload": true,
+   "offload_dit": true,
+   "quant": null,
+   "compile": false,
+   "flash": false,
+   "runs": 3,
+   "duration": 30.0,
+   "seed": 42,
+   "cprofile": false,
+   "phases": false,
+   "nsys_range": false
+  }
+ },
+ "summary": {
+  "wall_median_s": 7.387,
+  "wall_min_s": 5.992,
+  "wall_max_s": 25.346,
+  "wall_cv": 0.6828,
+  "time_costs_median": {
+   "dit_diffusion_per_step_time_cost": 0.062,
+   "dit_diffusion_time_cost": 0.494,
+   "dit_encoder_time_cost": 0.021,
+   "dit_offload_time_cost": 0.733,
+   "dit_total_time_cost": 1.41,
+   "dit_vae_decode_time_cost": 0.909,
+   "lm_phase1_time": 1.367,
+   "lm_phase2_time": 2.2,
+   "lm_total_time": 3.459,
+   "pipeline_total_time": 4.73
+  },
+  "peak_alloc_gb_max": 6.779,
+  "peak_reserved_gb_max": 6.932,
+  "cold_start_s": {
+   "dit_init": 23.6,
+   "lm_init": 39.94,
+   "warmup_run": 173.2792
+  }
+ },
+ "runs": [
+  {
+   "run": -1,
+   "warmup": true,
+   "wall_s": 173.2792,
+   "time_costs": {
+    "lm_phase1_time": 1.3417,
+    "lm_phase2_time": 1.1213,
+    "lm_total_time": 2.4631,
+    "dit_encoder_time_cost": 0.1517,
+    "dit_diffusion_time_cost": 10.3225,
+    "dit_diffusion_per_step_time_cost": 1.2903,
+    "dit_total_time_cost": 29.174,
+    "dit_offload_time_cost": 128.7154,
+    "dit_vae_decode_time_cost": 18.6998,
+    "pipeline_total_time": 31.6371
+   },
+   "peak_alloc_gb": 6.62,
+   "peak_reserved_gb": 6.74,
+   "codes_md5": "8669ef94f6",
+   "n_codes": 150,
+   "wav_md5": "32579692e6"
+  },
+  {
+   "run": 0,
+   "warmup": false,
+   "wall_s": 25.3456,
+   "time_costs": {
+    "lm_phase1_time": 13.801,
+    "lm_phase2_time": 3.5933,
+    "lm_total_time": 17.3943,
+    "dit_encoder_time_cost": 0.0216,
+    "dit_diffusion_time_cost": 0.7037,
+    "dit_diffusion_per_step_time_cost": 0.088,
+    "dit_total_time_cost": 1.6608,
+    "dit_offload_time_cost": 1.3643,
+    "dit_vae_decode_time_cost": 0.9355,
+    "pipeline_total_time": 19.0551
+   },
+   "peak_alloc_gb": 6.775,
+   "peak_reserved_gb": 6.916,
+   "codes_md5": "8669ef94f6",
+   "n_codes": 150,
+   "wav_md5": "32579692e6"
+  },
+  {
+   "run": 1,
+   "warmup": false,
+   "wall_s": 7.3868,
+   "time_costs": {
+    "lm_phase1_time": 1.3665,
+    "lm_phase2_time": 2.0923,
+    "lm_total_time": 3.4588,
+    "dit_encoder_time_cost": 0.0206,
+    "dit_diffusion_time_cost": 0.494,
+    "dit_diffusion_per_step_time_cost": 0.0618,
+    "dit_total_time_cost": 0.9844,
+    "dit_offload_time_cost": 0.3996,
+    "dit_vae_decode_time_cost": 0.4698,
+    "pipeline_total_time": 4.4432
+   },
+   "peak_alloc_gb": 6.779,
+   "peak_reserved_gb": 6.932,
+   "codes_md5": "8669ef94f6",
+   "n_codes": 150,
+   "wav_md5": "32579692e6"
+  },
+  {
+   "run": 2,
+   "warmup": false,
+   "wall_s": 5.9919,
+   "time_costs": {
+    "lm_phase1_time": 1.1196,
+    "lm_phase2_time": 2.2005,
+    "lm_total_time": 3.3201,
+    "dit_encoder_time_cost": 0.0204,
+    "dit_diffusion_time_cost": 0.4809,
+    "dit_diffusion_per_step_time_cost": 0.0601,
+    "dit_total_time_cost": 1.4099,
+    "dit_offload_time_cost": 0.7327,
+    "dit_vae_decode_time_cost": 0.9086,
+    "pipeline_total_time": 4.73
+   },
+   "peak_alloc_gb": 6.778,
+   "peak_reserved_gb": 6.932,
+   "codes_md5": "8669ef94f6",
+   "n_codes": 150,
+   "wav_md5": "32579692e6"
+  }
+ ]
+}

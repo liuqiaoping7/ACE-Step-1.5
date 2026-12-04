@@ -1,0 +1,62 @@
+{
+ "LM.generate_with_stop_condition": {
+  "calls": 1,
+  "s": 2.4811
+ },
+ "H.prepare_service_inputs": {
+  "calls": 1,
+  "s": 0.0032
+ },
+ "H.decode_codes": {
+  "calls": 2,
+  "s": 0.0007
+ },
+ "H.prepare_target_latents": {
+  "calls": 1,
+  "s": 0.0859
+ },
+ "H._prepare_batch": {
+  "calls": 1,
+  "s": 0.0963
+ },
+ "H.refer_latent": {
+  "calls": 1,
+  "s": 0.0002
+ },
+ "H.text_encoder": {
+  "calls": 1,
+  "s": 0.0115
+ },
+ "H.preprocess_batch": {
+  "calls": 1,
+  "s": 0.1972
+ },
+ "M.prepare_condition": {
+  "calls": 2,
+  "s": 0.0386
+ },
+ "M.generate_audio": {
+  "calls": 1,
+  "s": 0.538
+ },
+ "H.service_generate": {
+  "calls": 1,
+  "s": 1.4413
+ },
+ "H.tiled_decode": {
+  "calls": 1,
+  "s": 0.4715
+ },
+ "H.vae_decode_total": {
+  "calls": 1,
+  "s": 0.5304
+ },
+ "H.build_payload": {
+  "calls": 1,
+  "s": 0.0049
+ },
+ "H.generate_music(DiT total)": {
+  "calls": 1,
+  "s": 1.9834
+ }
+}

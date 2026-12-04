@@ -1,0 +1,68 @@
+         652142 function calls (552295 primitive calls) in 6.288 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1151 to 60 due to restriction <60>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    44362    0.049    0.000    2.703    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/utils/_device.py:105(__torch_function__)
+  571/472    0.001    0.000    2.553    0.005 {built-in method builtins.next}
+   137/99    0.000    0.000    2.386    0.024 /home/qiao/anaconda3/envs/py312/lib/python3.12/contextlib.py:141(__exit__)
+  573/296    2.076    0.004    2.076    0.007 {method 'item' of 'torch._C.TensorBase' objects}
+        2    0.000    0.000    1.797    0.899 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/audio_codes.py:47(_decode_audio_codes_to_latents)
+      8/6    0.003    0.000    1.772    0.295 /home/qiao/anaconda3/envs/py312/lib/python3.12/threading.py:323(wait)
+      7/4    0.000    0.000    1.634    0.409 /home/qiao/anaconda3/envs/py312/lib/python3.12/threading.py:637(wait)
+   137/96    0.001    0.000    1.623    0.017 /home/qiao/anaconda3/envs/py312/lib/python3.12/contextlib.py:132(__enter__)
+        1    0.000    0.000    1.187    1.187 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/conditioning_batch.py:21(_prepare_batch)
+        1    0.000    0.000    1.183    1.183 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/conditioning_text.py:20(_prepare_precomputed_lm_hints)
+       14    0.000    0.000    0.951    0.068 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/init_service_offload_context.py:14(_load_model_context)
+        1    0.000    0.000    0.892    0.892 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/vae_decode.py:16(tiled_decode)
+        1    0.000    0.000    0.891    0.891 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/vae_decode_chunks.py:13(_tiled_decode_inner)
+        1    0.000    0.000    0.891    0.891 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/vae_decode_chunks.py:118(_tiled_decode_offload_cpu)
+    44/22    0.851    0.019    0.851    0.039 {method 'cpu' of 'torch._C.TensorBase' objects}
+        3    0.721    0.240    0.721    0.240 {built-in method gc.collect}
+6794/6428    0.630    0.000    0.630    0.000 {method 'to' of 'torch._C.TensorBase' objects}
+        7    0.000    0.000    0.629    0.090 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/pinned_offload.py:80(load_to_device)
+        1    0.000    0.000    0.622    0.622 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/conditioning_target.py:35(_prepare_target_latents_and_wavs)
+        7    0.009    0.001    0.483    0.069 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/pinned_offload.py:88(_load_to_device)
+      248    0.000    0.000    0.365    0.001 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/modeling_layers.py:60(__call__)
+        1    0.000    0.000    0.338    0.338 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:1852(generate_audio)
+        6    0.000    0.000    0.323    0.054 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/utils/generic.py:912(wrapper)
+        2    0.000    0.000    0.320    0.160 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:1653(prepare_condition)
+        2    0.000    0.000    0.320    0.160 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:1531(forward)
+        2    0.000    0.000    0.311    0.155 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:1078(forward)
+        2    0.000    0.000    0.304    0.152 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:1026(unpack_timbre_embeddings)
+       12    0.000    0.000    0.300    0.025 /home/qiao/Documents/github/QNN/ACE-Step-1.5/acestep/core/generation/handler/init_service_memory_basic.py:61(_empty_cache)
+       15    0.000    0.000    0.300    0.020 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/cuda/memory.py:268(empty_cache)
+       15    0.300    0.020    0.300    0.020 {built-in method torch._C._cuda_emptyCache}
+        8    0.001    0.000    0.277    0.035 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:1307(forward)
+      192    0.016    0.000    0.264    0.001 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:478(forward)
+     1415    0.074    0.000    0.195    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py:59(forward)
+       56    0.000    0.000    0.171    0.003 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/nanovllm/models/qwen3.py:146(forward)
+       56    0.000    0.000    0.147    0.003 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/nanovllm/models/qwen3.py:72(forward)
+      412    0.006    0.000    0.141    0.000 /home/qiao/.cache/huggingface/modules/transformers_modules/acestep_hyphen_v15_hyphen_turbo/modeling_acestep_v15_turbo.py:292(forward)
+     2551    0.004    0.000    0.133    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1165(_fn)
+ 1277/696    0.129    0.000    0.130    0.000 {built-in method torch.tensor}
+       56    0.000    0.000    0.119    0.002 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/nanovllm/layers/attention.py:308(forward)
+       56    0.000    0.000    0.119    0.002 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/nanovllm/layers/attention.py:332(_forward_flash_attn)
+      607    0.010    0.000    0.102    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:904(compile_wrapper)
+        1    0.000    0.000    0.087    0.087 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/utils/generic.py:961(wrapper)
+    56/28    0.000    0.000    0.086    0.003 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/utils/deprecation.py:120(wrapped_func)
+        1    0.000    0.000    0.079    0.079 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/transformers/models/qwen3/modeling_qwen3.py:354(forward)
+      607    0.001    0.000    0.073    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_functorch/aot_autograd.py:1143(forward)
+      607    0.001    0.000    0.072    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py:1961(__call__)
+      607    0.003    0.000    0.072    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py:313(runtime_wrapper)
+      607    0.002    0.000    0.064    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/utils.py:124(call_func_at_runtime_with_args)
+       12    0.000    0.000    0.064    0.005 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/diffusers/utils/accelerate_utils.py:43(wrapper)
+       12    0.000    0.000    0.064    0.005 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_oobleck.py:396(decode)
+       12    0.000    0.000    0.064    0.005 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_oobleck.py:388(_decode)
+       12    0.000    0.000    0.063    0.005 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_oobleck.py:282(forward)
+       56    0.000    0.000    0.063    0.001 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/nanovllm/layers/attention.py:100(store_kvcache)
+       56    0.000    0.000    0.062    0.001 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/triton/runtime/jit.py:370(<lambda>)
+       56    0.001    0.000    0.062    0.001 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/triton/runtime/jit.py:695(run)
+      607    0.000    0.000    0.062    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_functorch/_aot_autograd/runtime_wrappers.py:517(wrapper)
+      607    0.001    0.000    0.061    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_inductor/output_code.py:611(__call__)
+     1944    0.001    0.000    0.060    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_compile.py:42(inner)
+      607    0.001    0.000    0.059    0.000 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/torch/_inductor/utils.py:3216(run)
+       60    0.000    0.000    0.059    0.001 /home/qiao/anaconda3/envs/py312/lib/python3.12/site-packages/diffusers/models/autoencoders/autoencoder_oobleck.py:136(forward)
+
+
